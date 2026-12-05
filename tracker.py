@@ -12,7 +12,18 @@ def add_product():
         print("Please enter a product name.")
         return
 
-    print(f"Product name entered: {name}")
+    price_text = input("Product price: ").strip()
+
+    try:
+        price = float(price_text)
+        if price < 0:
+            raise ValueError
+    except ValueError:
+        print("Enter a valid price, such as 19.99.")
+        return
+
+    print(f"Product: {name}")
+    print(f"Price: {price:.2f}")
 
 
 def main():
