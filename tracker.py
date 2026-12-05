@@ -5,4 +5,15 @@ def show_menu():
     print("3. Exit")
 
 
-show_menu()
+def main():
+    show_menu()
+    choice = input("Choose an option: ")
+
+    if choice == "3":
+        print("Goodbye!")
+    else:
+        print("That option is not ready yet.")
+
+
+if __name__ == "__main__":
+    main()
