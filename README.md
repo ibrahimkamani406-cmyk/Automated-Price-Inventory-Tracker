@@ -1,1 +1,1 @@
-# Automated-Price-Inventory-Tracker
+# automated-price-inventory-tracker
